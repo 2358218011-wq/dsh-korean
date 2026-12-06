@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-korean
+      name: '@local/dsh-korean'

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Korean mode",
+    "description": "Runs the whole DSH interface in Korean and makes the model reason in Korean. Adds a Korean entry to the left sidebar.",
+    "detail": "docs/DETAIL.md"
+  }
+}

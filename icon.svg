@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Korean mode">
+  <rect x="2" y="2" width="92" height="92" rx="22" fill="#14605a"/>
+  <rect x="2" y="2" width="92" height="92" rx="22" fill="none" stroke="#0e4a45" stroke-width="3"/>
+  <g fill="none" stroke="#f4fffb" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 30h34v40"/>
+    <path d="M74 18v60"/>
+    <path d="M62 48h12"/>
+  </g>
+  <circle cx="74" cy="80" r="4" fill="#8fe3c8"/>
+</svg>

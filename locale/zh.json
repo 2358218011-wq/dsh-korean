@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "韩语模式",
+    "description": "把 DSH 的全部界面切换为韩语，并让模型的推理过程使用韩语。会在左侧栏加入一个韩语入口。",
+    "detail": "docs/DETAIL.md"
+  }
+}

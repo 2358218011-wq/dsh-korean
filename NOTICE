@@ -1,0 +1,28 @@
+Third-party notices
+===================
+
+DeepSeek Harness (DSH)
+----------------------
+The Korean copy in `client.js` is a translation of user-interface strings that
+ship with DeepSeek Harness. The original strings and the interface they belong
+to are:
+
+    DeepSeek Harness
+    Copyright (c) 2026 DeepSeek
+    Licensed under the MIT License.
+
+This bundle keeps that notice and distributes only translated copies of those
+strings; it does not modify, and is not affiliated with, the original project.
+The translation itself is released under the same MIT license as the rest of
+this package (see `LICENSE`).
+
+No DeepSeek trademarks, logos, or artwork are redistributed here. The sidebar
+icon and the bundle icon are original drawings by the bundle authors, built from
+Hangul strokes rather than any third-party asset.
+
+Translations
+------------
+The Korean strings were produced with the assistance of a language model and
+then validated mechanically (key coverage, placeholder preservation, zero-width
+character checks). They have not been proofread by a professional Korean
+localizer. Corrections are welcome.
