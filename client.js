@@ -3,7 +3,7 @@
 // The language pack (every UI namespace, translated into Korean) is generated into this file by
 // scripts/build-client.mjs from the extracted English dictionaries.
 window.__ModuleLoader__.load({
-  id: '@local/dsh-korean',
+    id: 'dsh-korean',
   factory(require) {
     const React = require('react');
     const h = React.createElement;
