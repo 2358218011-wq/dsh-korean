@@ -1,6 +1,6 @@
 {
   "name": "dsh-korean",
-  "version": "0.1.1"
+  "version": "0.1.1",
   "description": "Korean mode for DeepSeek Harness: the whole web GUI in Korean, and Korean reasoning.",
   "license": "MIT",
   "type": "module",
